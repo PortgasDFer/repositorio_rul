@@ -1,0 +1,247 @@
+﻿@{
+}
+
+
+<nav class="app-header navbar navbar-expand bg-body bg-body-secondary shadow">
+    <div class="container-fluid">
+
+        <ul class="navbar-nav nav nav-tabs">
+
+            <li class="nav-item">
+                <a class="nav-link" data-lte-toggle="sidebar" href="#" role="button">
+                    <i class="bi bi-list text-info"></i>
+                </a>
+            </li>
+
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Cobranza
+                </a>
+                <ul class="dropdown-menu">
+
+                    <li><a class="dropdown-item " href="#" data-bs-toggle="modal" data-bs-target="#ModalEdicionRapida">Edición rápida</a></li>
+                    <li><a class="dropdown-item " href="/">Consultas</a></li>
+                    <li><a class="dropdown-item " href="#" data-bs-toggle="modal" data-bs-target="#ModalTraspasoRecibos">Traspaso de recibos</a></li>
+                    <li><a class="dropdown-item " href="#" data-bs-toggle="modal" data-bs-target="#ModalReasignacion">Reasignación de ejecutivos por Excel</a></li>
+                    <li><a class="dropdown-item " href="#" data-bs-toggle="modal" data-bs-target="#ModalBorrarComentarios">Borrar comentarios</a></li>
+
+
+                    <li><a class="dropdown-item " href="#" data-bs-toggle="modal" data-bs-target="#exampleModalToggle">Seguimiento Telefónico</a></li>
+                    <li><a class="dropdown-item " href="#" onclick="mostrarSeccion('dashboard');">Seguimiento Telefónico</a></li>
+
+
+                </ul>
+            </li>
+
+        </ul>
+    </div>
+</nav>
+
+
+<div class="modal fade" id="ModalEdicionRapida" tabindex="-1" aria-labelledby="ModalEdicionRapida" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="ModalEdicionRapida">Edición rápida</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+
+                <div class="card card-success card-outline mb-4">
+
+                    <div class="card-body">
+
+                        <div class="mb-3">
+                            <label for="poliza" class="col-form-label">Póliza:</label>
+                            <input type="text" class="form-control" id="poliza">
+                        </div>
+                        <div class="mb-3">
+                            <label for="endoso" class="col-form-label">Endoso:</label>
+                            <input type="text" class="form-control" id="endoso">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message-text" class="col-form-label">Recibo:</label>
+                            <textarea class="form-control" id="message-text"></textarea>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                <button type="button" class="btn btn-primary">Editar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade" id="ModalTraspasoRecibos" tabindex="-1" aria-labelledby="ModalTraspasoRecibos" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="ModalTraspasoRecibos">Recibos por Vencer</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+
+
+                <div class="card card-success card-outline mb-4">
+
+                    <div class="card-body">
+
+                        <div class="col-md-6">
+                            <label for="FechaIni" class="form-label">Fecha Inicial</label>
+                            <input type="date"
+                                   class="form-control"
+                                   id="FechaIni"
+                                   value="2018-07-22"
+                                   min="2018-01-01"
+                                   max="2018-12-31" />
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="FechaFin" class="form-label">Fecha Final</label>
+                            <input type="date"
+                                   class="form-control"
+                                   id="FechaFin"
+                                   value="2018-07-22"
+                                   min="2018-01-01"
+                                   max="2018-12-31" />
+                        </div>
+
+                        <hr>
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="radio" name="tipoRecibo" id="RecibosVencer">
+                            <label class="form-check-label" for="RecibosVencer"> Recibos por vencer </label>
+                        </div>
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="radio" name="tipoRecibo" id="TodosMensuales">
+                            <label class="form-check-label" for="TodosMensuales"> Todos los mensuales </label>
+                        </div>
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="radio" name="tipoRecibo" id="TodosTrimestrales">
+                            <label class="form-check-label" for="TodosTrimestrales"> Todos los trimestrales </label>
+                        </div>
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="radio" name="tipoRecibo" id="TodosSemestrales">
+                            <label class="form-check-label" for="TodosSemestrales"> Todos los semestrales </label>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-success float-end">Aceptar</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade" id="ModalBorrarComentarios" tabindex="-1" aria-labelledby="ModalBorrarComentarios" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="ModalBorrarComentarios">Borrar Comentarios</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+
+                <div class="card card-success card-outline mb-4">
+
+                    <div class="card-body">
+
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="radio" name="checks" id="PorPoliza">
+                            <label class="form-check-label" for="PorPoliza"> Por póliza </label>
+                        </div>
+                        <div class="form-check  mb-3">
+                            <input class="form-check-input" type="radio" name="checks" id="PorArchivo">
+                            <label class="form-check-label" for="PorArchivo"> Por Archivo </label>
+                        </div>
+
+                    </div>
+
+                    <hr />
+
+                    <div class="card-body">
+
+                        <div class="mb-3">
+                            <label for="txtPoliza" class="col-form-label">Póliza</label>
+                            <input type="text" class="form-control" id="txtPoliza">
+                        </div>
+                        <div class="mb-3">
+                            <label for="txtEndoso" class="col-form-label">Endoso</label>
+                            <input type="text" class="form-control" id="txtEndoso">
+                        </div>
+                        <div class="mb-3">
+                            <label for="txtRecibo" class="col-form-label">Recibo</label>
+                            <input type="text" class="form-control" id="txtRecibo">
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+            <div class="modal-footer">
+                @*<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>*@
+                <button type="button" class="btn btn-primary">Borrar comentarios</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade" id="ModalReasignacion" tabindex="-1" aria-labelledby="ModalReasignacion" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="ModalReasignacion">Reasignación de ejecutivos por Excel</h1>
+                <button type="button" class="btn-close text-danger" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <div class="card card-success card-outline mb-4">
+                    <div class="card-body">
+                        <div class="input-group mb-3">
+                            <input type="file" class="form-control" id="LoadExcelResignacionEjecutivos">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary">Reasignar ejecutivos</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade" id="exampleModalToggle" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+    <div class="alert">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content bg-success">
+                <div class="modal-header">
+                    <label class="col-sm-10 col-form-label">Show a second modal and hide this one with the button below.</label>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

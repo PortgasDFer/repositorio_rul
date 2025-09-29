@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\flservin\\Desktop\\SegCobranzaLTE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C34CB1DD-F4E7-409D-8F88-45E4A67151A7}|SegCobranzaLTE\\SegCobranzaLTE.csproj|c:\\users\\flservin\\desktop\\segcobranzalte\\segcobranzalte\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C34CB1DD-F4E7-409D-8F88-45E4A67151A7}|SegCobranzaLTE\\SegCobranzaLTE.csproj|solutionrelative:segcobranzalte\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34CB1DD-F4E7-409D-8F88-45E4A67151A7}|SegCobranzaLTE\\SegCobranzaLTE.csproj|C:\\Users\\flservin\\Desktop\\SegCobranzaLTE\\segcobranzalte\\views\\shared\\navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C34CB1DD-F4E7-409D-8F88-45E4A67151A7}|SegCobranzaLTE\\SegCobranzaLTE.csproj|solutionrelative:segcobranzalte\\views\\shared\\navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 106,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{99b8fa2f-ab90-4f57-9c32-949f146f1914}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 127,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\flservin\\Desktop\\SegCobranzaLTE\\SegCobranzaLTE\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SegCobranzaLTE\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\flservin\\Desktop\\SegCobranzaLTE\\SegCobranzaLTE\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SegCobranzaLTE\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T17:11:05.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "navBar.cshtml",
+              "DocumentMoniker": "C:\\Users\\flservin\\Desktop\\SegCobranzaLTE\\SegCobranzaLTE\\Views\\Shared\\navBar.cshtml",
+              "RelativeDocumentMoniker": "SegCobranzaLTE\\Views\\Shared\\navBar.cshtml",
+              "ToolTip": "C:\\Users\\flservin\\Desktop\\SegCobranzaLTE\\SegCobranzaLTE\\Views\\Shared\\navBar.cshtml",
+              "RelativeToolTip": "SegCobranzaLTE\\Views\\Shared\\navBar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-24T22:43:42.939Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

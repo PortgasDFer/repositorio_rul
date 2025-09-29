@@ -1,0 +1,374 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    //var tabla = ViewBag.MiTabla as System.Data.DataTable;
+
+}
+
+@section Styles {
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link href="https://cdn.datatables.net/v/bs5/dt-2.2.2/b-3.2.2/r-3.0.4/datatables.min.css" rel="stylesheet" integrity="sha384-23ZarRgdSlF776HSrX1pIBxI0QN4Qy6f+NBaWehBieqgusGOWCnDYrlMlo478Kmr" crossorigin="anonymous">
+    <link href="~/Content/jsTree/dist/themes/default/style.min.css" rel="stylesheet" />
+    <style>
+        .card-full {
+            height: 100%;
+        }
+
+        .vh-100 {
+            min-height: 100vh;
+        }
+    </style>
+
+}
+
+
+
+
+<main class="app-main">
+
+
+    <div class="row col-md-12">
+
+        <div class="app-content">
+            <div class="container-fluid">
+
+                <section id="tableConsultas" class="active">
+                    <div class="row mt-4">
+                        <div class="col-lg-12">
+                            <div class="card card-info card-outline mb-4">
+
+                                <div class="card-body p-0">
+                                    <div class="table-responsive">
+
+                                        <table class="table table-sm table-bordered table-striped" id="tabla-avisos">
+                                            <thead>
+                                                <tr>
+
+                                                    <th>nControlID</th>
+                                                    <th>Poliza</th>
+                                                    <th>Endoso</th>
+                                                    <th>Recibo</th>
+                                                    <th>Contratante</th>
+                                                    <th>Estatus</th>
+                                                    <th>Vence</th>
+                                                    <th>Llamar</th>
+                                                    <th>Ejecutivo</th>
+                                                    <th>Abrir Registro</th>
+                                                </tr>
+                                            </thead>
+                                        </table>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="Seguimientos" class="inactive">
+                    <br />
+                    <div class="row mt-4">
+                        <div class="col-lg-12">
+                            <div class="card card-info card-outline  mb-4">
+
+                                <div class="card-header p-0 mx-3 ">
+                                    <nav class="app-header navbar navbar-expand bg-body float-end mb-3">
+                                        <ul class="navbar-nav nav nav-tabs">
+
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#" role="button"> Consulta de póliza</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#" role="button"> Deglose de Vehiculos</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#" role="button"> Liga de pago</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#" role="button"> Conekta</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#" role="button"> Carta depósito</a>
+                                            </li>
+
+                                        </ul>
+                                    </nav>
+                                </div>
+                                <br />
+                                <div class="card-body  p-0">
+
+
+                                    <div class="row">
+                                        <div class="col-lg-5 connectedSortable">
+
+                                            <div class="row">
+                                                @*<h3  style="text-align:center;">Información general</h3>*@
+                                            </div>
+
+                                            <div class="card mb-4 ms-3" style="height:313px">
+
+                                                <div class="row mb-3">
+                                                    <label class="col-sm-2 col-form-label">Póliza: </label>
+                                                    <label class="col-sm-10 col-form-label">0111011100111</label>
+                                                </div>
+
+                                                <div class="row mb-3">
+                                                    <label class="col-sm-2 col-form-label">Oficina</label>
+                                                    <div class="col-sm-10">
+                                                        <label class="col-sm-10 col-form-label">2</label>
+                                                    </div>
+                                                </div>
+
+
+
+                                            </div>
+                                            <div class="card direct-chat direct-chat-primary  ms-3 mb-4" style="height:313px">
+                                                <div class="card-header">
+                                                    <h3 class="card-title">Direct Chat</h3>
+
+                                                </div>
+                                                <div class="card-body">
+
+                                                </div>
+                                                <div class="card-footer">
+                                                    <form action="#" method="post">
+                                                        <div class="input-group">
+                                                            <input type="text"
+                                                                   name="message"
+                                                                   placeholder="Type Message ..."
+                                                                   class="form-control" />
+                                                            <span class="input-group-append">
+                                                                <button type="button" class="btn btn-primary">Send</button>
+                                                            </span>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-7 connectedSortable">
+
+                                            <div class="row">
+                                                @*<h3  style="text-align:center;">Datos de cálculo e información complementaria</h3>*@
+                                            </div>
+
+                                            <div class="card text-white bg-gradient   bg-opacity-50 me-3 mb-4">
+                                                <div class="card-header border-0">
+                                                    <h3 class="card-title">Sales Value</h3>
+
+                                                </div>
+                                                <div class="card-body">
+                                                    <div id="world-map" style="height: 220px"></div>
+                                                </div>
+                                                <div class="card-footer border-0">
+                                                    <div class="row">
+
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="card text-white  bg-gradient  bg-opacity-50 me-3 mb-4">
+                                                <div class="card-header border-0">
+                                                    <h3 class="card-title">Sales Value</h3>
+
+                                                </div>
+                                                <div class="card-body">
+                                                    <div id="world-map" style="height: 220px"></div>
+                                                </div>
+                                                <div class="card-footer border-0">
+                                                    <div class="row">
+
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                </div>
+
+                                <div class="card-footer  p-0">
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="dashboard" class="inactive ">
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+
+                            <div class="info-box mb-3 text-bg-light">
+
+                                <div class="info-box-content">
+                                    <canvas id="myChart" @*width="400"*@ height="200"></canvas>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <div class="info-box mb-3 text-bg-danger">
+                                <span class="info-box-icon">
+                                    <i class="bi bi-cloud-download"></i>
+                                </span>
+
+                                <div class="info-box-content">
+                                    <span class="info-box-text">Downloads</span>
+                                    <span class="info-box-number">114,381</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Third Row -->
+                    <div class="row g-3 mt-4">
+                        <div class="col-md-8">
+
+                            <div class="info-box mb-3 text-bg-info">
+                                <span class="info-box-icon">
+                                    <i class="bi bi-chat-fill"></i>
+                                </span>
+
+                                <div class="info-box-content">
+                                    <span class="info-box-text">Direct Messages</span>
+                                    <span class="info-box-number">163,921</span>
+                                </div>
+                            </div>
+
+
+                        </div>
+                        <div class="col-md-4">
+
+                            <div class="info-box mb-3 text-bg-primary">
+                                <span class="info-box-icon">
+                                    <i class="bi bi-chat-fill"></i>
+                                </span>
+
+                                <div class="info-box-content">
+                                    <span class="info-box-text">Direct Messages</span>
+                                    <span class="info-box-number">163,921</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Second Row -->
+                    <div class="row g-3 mt-4">
+                        <div class="col-md-3">
+
+                            <div class="info-box mb-3 text-bg-dark">
+                                <span class="info-box-icon">
+                                    <i class="bi bi-chat-fill"></i>
+                                </span>
+
+                                <div class="info-box-content">
+                                    <span class="info-box-text">Direct Messages</span>
+                                    <span class="info-box-number">163,921</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="col-md-3">
+
+                            <div class="info-box mb-3 text-bg-secondary">
+                                <span class="info-box-icon">
+                                    <i class="bi bi-chat-fill"></i>
+                                </span>
+
+                                <div class="info-box-content">
+                                    <span class="info-box-text">Direct Messages</span>
+                                    <span class="info-box-number">163,921</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="col-md-6">
+
+                            <div class="info-box mb-3 text-bg-light">
+                                <span class="info-box-icon">
+                                    <i class="bi bi-chat-fill"></i>
+                                </span>
+
+                                <div class="info-box-content">
+                                    <span class="info-box-text">Direct Messages</span>
+                                    <span class="info-box-number">163,921</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                </section>
+
+                <section id="GeneracionSeguimientos" class="inactive ">
+                    <div class="row h-100">
+                        <!--Columna izquierda combinada-->
+                        <div class="col-6 d-flex">
+                            <div class="card w-100 card card-danger card-outline mb-3 card-full vh-100">
+                                <div class="card-body">
+                                    Columna izquierda (combinada)
+                                </div>
+                            </div>
+                        </div>
+                        <!--Columna izquierda combinada-->
+
+                        <!--2 Columnas derechas-->
+                        <div class="col-6 d-flex flex-column">
+                            <!--Primera card-->
+                            <div class="row flex-fill">
+                                <div class="col-12 d-flex">
+                                    <div class="card w-100 card-danger card-outline mb-3 vh-40">
+                                        <div class="card-body">
+                                            Superior derecha
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--Segunda card-->
+                            <div class="row flex-fill">
+                                <div class="col-12 d-flex">
+                                    <div class="card w-100 card-danger card-outline mb-3 vh-40">
+                                        <div class="card-body">
+                                            Inferior derecha
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                </section>
+
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+</main>
+
+@section Scripts
+{
+
+    <script src="~/Content/jquery-3.7.1.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+    <script src="https://cdn.datatables.net/v/bs5/dt-2.2.2/b-3.2.2/r-3.0.4/datatables.min.js" integrity="sha384-yd4wgw7In8hK2cFVn1xhKcivIuZp7+FanT6vXDwJbBwew1oHzlz82XdkjSjow7U3" crossorigin="anonymous"></script>
+    <script src="https://cdn.datatables.net/fixedheader/3.4.0/js/dataTables.fixedHeader.min.js"></script>
+
+    <script src="~/Content/jsTree/dist/jstree.min.js"></script>
+
+    <script src="~/JS/HomeIndex.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+}
+
